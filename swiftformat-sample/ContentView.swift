@@ -16,9 +16,8 @@ struct ContentView: View {
                 .foregroundStyle(.tint)
             Text("Hello, world!")
         }
-        if List.count == 0 {
-
-            
+        if List.isEmpty {
+            Text("aaa")
         }
     }
 }
